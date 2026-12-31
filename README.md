@@ -935,6 +935,7 @@ The `pkg/` links point to Blood’s own packages. [Blood Bank](https://bloodbank
 - [ghf](https://github.com/OneNoted/ghf) - Compare test volume to implementation size and identify possible duplicate coverage.
 - [gitleaks-blood](https://github.com/Siemko/gitleaks-blood) - Check your own Git history for inadvertently published credentials.
 - [Given](https://github.com/vibesdotdev/given-lang) - Express a rule in plain English and look for counterexamples.
+- [Hatcher Chaos](https://github.com/HatcherLabs/hatcher-chaos) - Replay simulated tool timeouts in a browser or terminal to see how idempotency prevents duplicate actions.
 - [Hegelglobin](https://github.com/pvillega/Hegelglobin) - Minimize failing Hegel property tests into cases that are easier to reproduce.
 - [judgelint-blood](https://github.com/jpcamara/judgelint-blood) - Apply project-specific judgelint rules through a language model during code review.
 - [kekkijyutsu](https://github.com/Allianaab2m/kekkijyutsu) - Compare snapshots and report changes alongside source diagnostics or rendered Markdown.
